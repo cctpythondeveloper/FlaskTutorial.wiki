@@ -32,7 +32,7 @@ FlaskはDjangoに比べて簡単に書ける，かつ理解がしやすいとい
 そもそもなぜPythonでWebアプリケーションを書く必要があるのだろうか．
 
 PythonのWebアプリケーション(Djangoなどを含めて)が普及していない理由としては主に以下の3つである．
-1. 国内でPythoner(Pythonを使う人)が少ない
+1. 国内でPythonista(Pythonを使う人)が少ない
 2. 国内ではRubyが普及しており，`Ruby on Rails`の普及率が高い，かつ使いやすい
 3. Python自体があまり多くのリクエストを捌くことを得意としない
 
