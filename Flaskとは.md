@@ -56,13 +56,13 @@ RESTfulとは，Webアプリケーションの設計思想の1つであり，ク
 
 - RESTfulでない例
   - ユーザの情報を取得
-    - http://www.sample.com/123
+    - `http://www.sample.com/123`
   - 画像の情報を取得
-    - http://www.sample.com/234
+    - `http://www.sample.com/234`
 - RESTfulの例
   - ユーザの情報を取得
-    - http://www.sample.com/user/123
+    - `http://www.sample.com/user/123`
   - 画像の情報を取得
-    - http://www.sample.com/image/234
+    - `http://www.sample.com/image/234`
 
 上記のように，RESTfulの場合，ユーザ情報を扱う場合と画像を扱う場合にURLから直感的に判別が可能である．
