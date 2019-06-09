@@ -18,4 +18,5 @@ $ pipenv shell
 $ pipenv install flask
 # Pipfile.lockに指定されているパッケージをインストール
 $ pipenv sync
+# ログイン
 ```
