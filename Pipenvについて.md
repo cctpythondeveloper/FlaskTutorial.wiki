@@ -14,9 +14,13 @@ $ pipenv --three # python3で構築するという意味
 $ pipenv --two # python2で構築する．使うな！
 # 仮想環境にログイン
 $ pipenv shell
+# もしくは
+$ source bin/activate
 # ライブラリのインストール
 $ pipenv install flask
-# Pipfile.lockに指定されているパッケージをインストール
-$ pipenv sync
-# ログイン
+# ログアウト
+$ exit
+$ deactivate
+# Pipenvのパッケージをすべてインストール
+$ pipenv install
 ```
